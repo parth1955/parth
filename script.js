@@ -105,3 +105,20 @@ if (roleEl && !matchMedia("(prefers-reduced-motion:reduce)").matches) {
     }, 2600);
 }
 }
+(function () {
+    var roles = ["UX Researcher", "UI Designer"];
+    var roleIndex = 0;
+    var roleEl = document.getElementById("roleText");
+    if (!roleEl) return;
+
+    roleEl.textContent = roles[0];
+
+    setInterval(function () {
+        roleEl.classList.add("fade");
+        setTimeout(function () {
+            roleIndex = (roleIndex + 1) % roles.length;
+            roleEl.textContent = roles[roleIndex];
+            roleEl.classList.remove("fade");
+        }, 300);
+    }, 2600);
+})();
