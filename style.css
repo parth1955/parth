@@ -1133,3 +1133,49 @@ footer .wrap {
     }
 }
 
+/* mobile text & button overflow fix */
+@media (max-width: 520px) {
+    .btn {
+        padding: 11px 16px;
+        font-size: 13.5px;
+        white-space: nowrap;
+    }
+
+    .sh {
+        align-items: center;
+        gap: 10px;
+    }
+
+    .sh h2,
+    .works-page h1 {
+        font-size: 26px;
+        line-height: 1.15;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+        line-height: 1.1;
+    }
+
+    .sv h2,
+    .tm h2,
+    .ap-intro h1 {
+        font-size: 28px;
+        line-height: 1.15;
+    }
+
+    .ct h2 {
+        font-size: 32px;
+        line-height: 1.08;
+    }
+
+    .row {
+        font-size: 15.5px;
+        align-items: baseline;
+    }
+
+    .row small {
+        font-size: 12px;
+        white-space: nowrap;
+    }
+}
